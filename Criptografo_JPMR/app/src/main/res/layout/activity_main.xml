@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://tools.test"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#EAEAEA"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="16dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginRight="10dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NOMBRE: "
+                android:textStyle="bold"
+                android:textColor="#000000" />
+
+            <EditText
+                android:id="@+id/etNombre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@android:drawable/edit_text"
+                android:inputType="textCapCharacters"
+                android:padding="8dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:drawable/dialog_holo_light_frame"
+            android:padding="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="GÉNERO"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:layout_gravity="center_horizontal" />
+
+            <RadioGroup
+                android:id="@+id/rgGenero"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/rbHombre"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Hombre"
+                    android:textColor="#000000" />
+
+                <RadioButton
+                    android:id="@+id/rbMujer"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Mujer"
+                    android:textColor="#000000"
+                    android:layout_marginStart="8dp" />
+            </RadioGroup>
+        </LinearLayout>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnLimpiar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="LIMPIAR"
+        android:textColor="#CCCCFF"
+        android:layout_marginBottom="16dp" />
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="4"
+        android:rowCount="3"
+        android:background="#CCCCFF"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp">
+
+        <CheckBox android:id="@+id/cbAtento" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="ATENTO" android:textColor="#000000" />
+        <CheckBox android:id="@+id/cbFeo" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="FEO" android:textColor="#000000" />
+        <CheckBox android:id="@+id/cbAlto" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="ALTO" android:textColor="#000000" />
+        <CheckBox android:id="@+id/cbInteligente" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="INTELIGENTE" android:textColor="#000000" />
+
+        <CheckBox android:id="@+id/cbGuapo" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="GUAPO" android:textColor="#000000" />
+        <CheckBox android:id="@+id/cbAsertivo" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="ASERTIVO" android:textColor="#000000" />
+        <CheckBox android:id="@+id/cbPersistente" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="PERSISTENTE" android:textColor="#000000" />
+        <CheckBox android:id="@+id/cbChaparro" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="CHAPARRO" android:textColor="#000000" />
+
+        <CheckBox android:id="@+id/cbIndependiente" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="INDEPENDIENTE" android:textColor="#000000" android:textSize="11sp" />
+        <CheckBox android:id="@+id/cbJusto" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="JUSTO" android:textColor="#000000" />
+        <CheckBox android:id="@+id/cbGacho" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="GACHO" android:textColor="#000000" />
+        <CheckBox android:id="@+id/cbRaro" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="RARO" android:textColor="#000000" />
+    </GridLayout>
+
+    <Button
+        android:id="@+id/btnCriticar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CRITICAR"
+        android:textColor="#CCCCFF"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/tvResultado"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#CCCCFF"
+        android:gravity="top|start"
+        android:padding="12dp"
+        android:text="AQUÍ SE MOSTRARÁ LA CRÍTICA..."
+        android:textColor="#000000"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+</LinearLayout>

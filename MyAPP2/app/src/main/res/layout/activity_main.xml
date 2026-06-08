@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="409dp"
+        android:layout_height="729dp"
+        android:orientation="vertical"
+        tools:layout_editor_absoluteX="1dp"
+        tools:layout_editor_absoluteY="1dp">
+
+        <TextView
+            android:id="@+id/lbTitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Suma de números"
+            android:textSize="30sp"
+            android:textAlignment="center"
+            android:background="@color/cardview_dark_background"
+            android:textColor="@color/white"/>
+
+        <TextView
+            android:id="@+id/lbNum1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Número 1"
+            android:textSize="30sp"
+            android:background="@color/blue"
+            android:textColor="@color/white"
+            />
+
+        <EditText
+            android:id="@+id/ctNum1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:inputType="number"
+            android:textSize="25sp"
+            android:textAlignment="center"/>
+
+        <TextView
+            android:id="@+id/lbNum2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Número 2:"
+            android:textSize="30sp"
+            android:background="@color/blue"
+            android:textColor="@color/white"
+            />
+
+        <EditText
+            android:id="@+id/ctNum2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:inputType="number"
+            android:textSize="25sp"
+            android:textAlignment="center"
+            />
+
+        <Button
+            android:id="@+id/btnCalcular"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calcular"
+            android:textSize="30sp"
+            />
+
+        <TextView
+            android:id="@+id/lbResultado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Resultado:"
+            android:textAlignment="center"
+            android:textSize="30sp"
+            android:background="@color/blue"
+            android:textColor="@color/white"
+            />
+
+        <TextView
+            android:id="@+id/ctResultado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="30sp"
+            android:textAlignment="center"
+            android:textColor="@color/blue"
+            />
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Criticógrafo"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="#FFFFFF"
+            android:background="#2196F3"
+            android:padding="20dp"/>
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nombre:"
+            android:textSize="18sp"
+            android:layout_marginTop="20dp"/>
+
+
+        <EditText
+            android:id="@+id/txtNombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ingrese nombre"/>
+
+
+        <!-- Género -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Género:"
+            android:textSize="18sp"
+            android:layout_marginTop="20dp"/>
+
+
+        <RadioGroup
+            android:id="@+id/radioGenero"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+
+            <RadioButton
+                android:id="@+id/rbHombre"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hombre"/>
+
+
+            <RadioButton
+                android:id="@+id/rbMujer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:text="Mujer"/>
+
+
+        </RadioGroup>
+
+
+        <!-- Características -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Características:"
+            android:textSize="18sp"
+            android:layout_marginTop="20dp"/>
+
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2">
+
+
+            <CheckBox
+                android:id="@+id/chkAlto"
+                android:text="Alto"/>
+
+
+            <CheckBox
+                android:id="@+id/chkFeo"
+                android:text="Feo"/>
+
+
+            <CheckBox
+                android:id="@+id/chkListo"
+                android:text="Listo"/>
+
+
+            <CheckBox
+                android:id="@+id/chkExtravagante"
+                android:text="Extravagante"/>
+
+
+            <CheckBox
+                android:id="@+id/chkGuapo"
+                android:text="Guapo"/>
+
+
+            <CheckBox
+                android:id="@+id/chkRaro"
+                android:text="Raro"/>
+
+
+            <CheckBox
+                android:id="@+id/chkPersistente"
+                android:text="Persistente"/>
+
+
+            <CheckBox
+                android:id="@+id/chkChaparro"
+                android:text="Chaparro"/>
+
+
+            <CheckBox
+                android:id="@+id/chkIndependiente"
+                android:text="Independiente"/>
+
+
+            <CheckBox
+                android:id="@+id/chkJusto"
+                android:text="Justo"/>
+
+
+            <CheckBox
+                android:id="@+id/chkGacho"
+                android:text="Gacho"/>
+
+
+        </GridLayout>
+
+
+        <Button
+            android:id="@+id/btnCriticar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Criticar"
+            android:textSize="22sp"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"/>
+
+
+        <TextView
+            android:id="@+id/txtResultado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:layout_marginTop="20dp"/>
+
+
+        <Button
+            android:id="@+id/btnLimpiar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Limpiar"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#757575"
+            android:textSize="22sp"
+            android:layout_gravity="center"
+            android:layout_marginTop="10dp"/>
+    </LinearLayout>
+
+
+</ScrollView>
